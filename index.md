@@ -103,7 +103,9 @@ Each of the three answers a different part of the question; the set is not the s
 Proposal completed and submitted. The analysis has not been run yet, so this page reports the plan and the criteria, not results.
 
 ### Document
-[Preliminary project proposal (PDF)](files/CISC7204-Assignment01-MC632743-PreliminaryProjectProposal.pdf)
+[Preliminary project proposal (Word)](files/CISC7204-Assignment01-MC632743-PreliminaryProjectProposal.docx)
+
+[Same proposal as PDF](files/CISC7204-Assignment01-MC632743-PreliminaryProjectProposal.pdf)
 
 ## Assignment 02: Pair Project — Crime and House Prices in London Boroughs
 

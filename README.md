@@ -10,7 +10,7 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 
 ## Structure
 - `index.md` — portfolio page (About Me, Technical Skills, Projects, Featured Project, Assignment 01 proposal, Assignment 02 pair project, Team Project)
-- `files/` — the Assignment 01 preliminary proposal (PDF) and the Assignment 02 revised pair proposal (Word)
+- `files/` — the Assignment 01 preliminary proposal (Word and PDF) and the Assignment 02 revised pair proposal (Word)
 - `images/` — figures for the individual project
 - `images/assignment-01/` — notebook figures from the Assignment 01 final and practice projects
 - `images/assignment-02/` — notebook figures from the Assignment 02 visualisation work
@@ -20,6 +20,7 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 | Project | Level | Status |
 |---|---|---|
 | Education, Salary and Working Hours Analysis | Individual analysis | Completed |
+| Assignment 01 analysis notebooks | Individual coursework | Completed |
 | Air Quality in Macau — Preliminary Proposal | Individual proposal | Proposal completed |
 | Crime and House Prices in London Boroughs — Pair Proposal | Pair 06 | Completed |
 | Crime and House Prices in London Boroughs — Team Project | Team 05 | Completed |
