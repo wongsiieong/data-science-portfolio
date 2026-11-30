@@ -14,6 +14,7 @@ I am a Data Science student at the University of Macau. I am developing skills i
 | Project | Level | Status |
 |---|---|---|
 | [Education, Salary and Working Hours](#featured-project-education-salary-and-working-hours-analysis) | Individual analysis | Completed |
+| [Assignment 01 analysis notebooks](#assignment-01-analysis-notebooks) | Individual coursework | Completed |
 | [Air Quality in Macau — Preliminary Proposal](#assignment-01-preliminary-proposal-air-quality-in-macau) | Individual proposal | Proposal completed |
 | [Crime and House Prices in London Boroughs — Pair Proposal](#assignment-02-pair-project-crime-and-house-prices-in-london-boroughs) | Pair (Pair 06) | Completed |
 | [Crime and House Prices in London Boroughs — Team Project](#team-project-crime-and-house-prices-in-london-boroughs) | Team (Team 05) | Completed |
@@ -41,6 +42,25 @@ This is observational data, so the plots show correlation rather than causation.
 
 ### Project Repository
 [View the code and README](https://github.com/wongsiieong/data-science-project)
+
+### Status
+Completed
+
+## Assignment 01: Analysis Notebooks
+
+Ten lab notebooks, a practice project and a final project were completed for Assignment 01. Two figures from the notebook outputs are shown here; the full notebooks are in the [Assignment 01 repository](https://github.com/wongsiieong/assignment-01-data-analysis).
+
+### Final project: house prices against floor area
+
+The final project asks which features relate to house sale prices in King County, and how well regression models predict price. The scatter below plots sale price against the size of the above-ground floor, with a fitted line as a visual guide. Single-feature and multiple linear regression, a scaling–polynomial pipeline, Ridge regression and a degree-2 polynomial Ridge were compared on a train/test split; the best multiple-feature model reached an R-squared of about 0.75, and Ridge on the test set about 0.65.
+
+![House price against above-ground floor area, King County sales, with a fitted line](images/assignment-01/house-price-vs-floor-area.png)
+
+### Practice project: insurance charges against BMI
+
+The practice project asks which factors relate to medical insurance charges. The regression plot below shows charges against body mass index, with the fitted line and its confidence band. Smoker status has the strongest correlation with charges (r about 0.79), and the notebook compares linear, multiple and polynomial fits on a train/test split.
+
+![Insurance charges against BMI, with a fitted line and confidence band](images/assignment-01/insurance-charges-vs-bmi.png)
 
 ### Status
 Completed
@@ -95,6 +115,28 @@ In London, do administrative areas with more recorded crime have lower average h
 
 ### My Contribution
 My part was the written and administrative side: I rewrote the individual draft into a pair proposal, rebuilt the figure commentary sentence by sentence so that each sentence states what the axes carry and what the coefficient is, wrote the caption, set the cover page and the two-person division table, fixed the file name, checked the data citations against the London Datastore, GLA and HM Land Registry pages, and confirmed the Moodle upload for both members. I also led the Module 01 and Module 02 notebooks and reviewed the later modules. The cleaning, the join, the correlation code and the scatter code were FAN's.
+
+### Visualisation Work: Selected Figures
+
+The visualisation notebooks and Dash apps for Modules 01 to 05 are in the [Assignment 02 repository](https://github.com/wongsiieong/assignment-02-data-visualization). The figures below are from the final automobile-sales notebook, the practice wildfire notebook, and the Matplotlib subplot exercise. Each one is a chart output from a notebook that runs from a clean kernel.
+
+![Automobile sales during recession periods, with the 1981–82 and 2007–09 recessions marked](images/assignment-02/sales-recession-periods.png)
+
+![Average automobile sales against average advertising expenditure in non-recession years](images/assignment-02/sales-vs-advertising.png)
+
+![Average automobile sales in recession and non-recession periods](images/assignment-02/average-sales-recession.png)
+
+![Vehicle-wise sales in recession and non-recession periods](images/assignment-02/vehicle-type-recession.png)
+
+![GDP variation in recession and non-recession periods, shown as two subplots with confidence bands](images/assignment-02/gdp-recession-subplots.png)
+
+![Effect of the unemployment rate on sales, by vehicle type](images/assignment-02/unemployment-vehicle-type.png)
+
+![Estimated fire area by year in the Australian wildfire data](images/assignment-02/fire-area-by-year.png)
+
+![Mean estimated fire radiative power against mean confidence](images/assignment-02/fire-power-vs-confidence.png)
+
+![Four plots in one figure: line, scatter, histogram and pie chart](images/assignment-02/four-plots-subplots.png)
 
 ### Findings
 - Spearman ρ between the crime rate and average price is **0.47** (n = 32, p = 0.007), the opposite of the claim.

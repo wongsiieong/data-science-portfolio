@@ -12,6 +12,8 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 - `index.md` — portfolio page (About Me, Technical Skills, Projects, Featured Project, Assignment 01 proposal, Assignment 02 pair project, Team Project)
 - `files/` — the Assignment 01 preliminary proposal (PDF) and the Assignment 02 revised pair proposal (Word)
 - `images/` — figures for the individual project
+- `images/assignment-01/` — notebook figures from the Assignment 01 final and practice projects
+- `images/assignment-02/` — notebook figures from the Assignment 02 visualisation work
 - `images/team/` — figures for the team project
 
 ## Projects on the page
