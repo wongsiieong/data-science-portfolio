@@ -2,7 +2,7 @@
 
 **Live site:** <https://wongsiieong.github.io/data-science-portfolio/> · **GitHub:** <https://github.com/wongsiieong>
 
-**Jump to:** [About](#about) · [Skills](#skills) · [Projects](#projects) · [Featured project](#featured) · [Assignment 01](#a1) · [Assignment 02](#a2) · [Team project](#team) · [Reproducibility](#repro) · [Data sources](#sources) · [Contact](#contact)
+**Jump to:** [About](#about) · [Skills](#skills) · [Projects](#projects) · [Feedback](#feedback) · [Featured project](#featured) · [Assignment 01](#a1) · [Assignment 02](#a2) · [Team project](#team) · [Reproducibility](#repro) · [Data sources](#sources) · [Contact](#contact)
 
 ### Portfolio at a glance
 
@@ -10,6 +10,12 @@
 - **Pair work (Pair 06)** — a London crime-and-house-price study across 32 boroughs, reported as a rank correlation (ρ = 0.47) and then adjusted for earnings (0.24), plus ten lab notebooks and five Dash projects.
 - **Team work (Team 05)** — a six-person project on the same London data, where I was scribe and liaison and wrote the interpretation that ties each member's results together.
 - **What ties it together** — every claim on this page can be traced to a number printed by a notebook, and every project links to a public repository that can be re-run.
+
+<a id="feedback"></a>
+
+## Feedback and Improvement
+
+A classmate reviewed the first version of this portfolio. The feedback was that the page described the five education groups in text but did not show how large each group is, so a reader could not see the sample composition behind the comparison. I added a treemap of the education groups and placed it next to the violin plots in the featured project (commit [`227fca9`](https://github.com/wongsiieong/data-science-portfolio/commit/227fca9), *Add treemap visualization based on peer feedback*). The added figure is visible under [Featured Project](#featured).
 
 <a id="about"></a>
 

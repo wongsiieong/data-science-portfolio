@@ -22,6 +22,7 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 - [x] Findings are supported by readable visualizations with captions
 - [x] Analysis can be reproduced using the README instructions in each repository
 - [x] All links work, and no sensitive information is exposed
+- [x] A classmate reviewed the portfolio; the feedback led to the treemap in commit 227fca9
 
 ## Projects on the page
 | Project | Level | Status |
