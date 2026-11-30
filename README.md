@@ -4,9 +4,20 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 
 - Live site: https://wongsiieong.github.io/data-science-portfolio/
 - Individual project repository: https://github.com/wongsiieong/data-science-project
+- Assignment 01 repository (lab notebooks, final and practice projects): https://github.com/wongsiieong/assignment-01-data-analysis
+- Assignment 02 repository (visualisation notebooks and Dash apps): https://github.com/wongsiieong/assignment-02-data-visualization
 - Team project repository: https://github.com/DeoxysD/cisc7204-london-boroughs
 
 ## Structure
-- `index.md` — portfolio page (About Me, Technical Skills, Featured Project, Team Project)
+- `index.md` — portfolio page (About Me, Technical Skills, Projects, Featured Project, Assignment 01 proposal, Assignment 02 pair project, Team Project)
+- `files/` — the Assignment 01 preliminary proposal (PDF) and the Assignment 02 revised pair proposal (Word)
 - `images/` — figures for the individual project
 - `images/team/` — figures for the team project
+
+## Projects on the page
+| Project | Level | Status |
+|---|---|---|
+| Education, Salary and Working Hours Analysis | Individual analysis | Completed |
+| Air Quality in Macau — Preliminary Proposal | Individual proposal | Proposal completed |
+| Crime and House Prices in London Boroughs — Pair Proposal | Pair 06 | Completed |
+| Crime and House Prices in London Boroughs — Team Project | Team 05 | Completed |

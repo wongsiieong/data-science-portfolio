@@ -9,6 +9,15 @@ I am a Data Science student at the University of Macau. I am developing skills i
 - **Tools**: Jupyter Notebook, Anaconda, Git/GitHub
 - **Data analysis**: data cleaning, exploratory data analysis, statistical plotting
 
+## Projects
+
+| Project | Level | Status |
+|---|---|---|
+| [Education, Salary and Working Hours](#featured-project-education-salary-and-working-hours-analysis) | Individual analysis | Completed |
+| [Air Quality in Macau — Preliminary Proposal](#assignment-01-preliminary-proposal-air-quality-in-macau) | Individual proposal | Proposal completed |
+| [Crime and House Prices in London Boroughs — Pair Proposal](#assignment-02-pair-project-crime-and-house-prices-in-london-boroughs) | Pair (Pair 06) | Completed |
+| [Crime and House Prices in London Boroughs — Team Project](#team-project-crime-and-house-prices-in-london-boroughs) | Team (Team 05) | Completed |
+
 ## Featured Project: Education, Salary and Working Hours Analysis
 
 ### Research Question
@@ -36,6 +45,72 @@ This is observational data, so the plots show correlation rather than causation.
 ### Status
 Completed
 
+## Assignment 01: Preliminary Proposal — Air Quality in Macau
+
+### Research Question
+How does air quality in Macau vary over time, and which air pollutants (PM2.5, O3, NO2) have the greatest influence on the Air Quality Index (AQI)?
+
+### Scope and Data Sources
+The proposal names Macau as the region and air quality as the domain, and works only from open data: the IQAir Macau monitoring page and the OpenAQ platform, which allows city readings to be exported as CSV. The unit of analysis is a monitoring station reading over time, not a household or a district average.
+
+### Planned Analysis
+1. Download the station readings and load them with pandas, recording rows, columns, data types and missing values.
+2. Clean the series: handle missing readings, correct formats, and keep outliers flagged rather than silently removed.
+3. Run exploratory analysis: AQI over time, comparison between roadside and general stations, and monthly and seasonal patterns.
+4. Correlate each pollutant with the AQI, then fit a linear or polynomial regression of AQI on the pollutant levels.
+5. Produce the final visual set and a short written summary of findings and limitations.
+
+### Planned Visualizations
+- A daily AQI time series, to show seasonal and yearly movement.
+- A box plot comparing roadside and general stations, to show that station type changes what is recorded.
+- A correlation heatmap between pollutants and the AQI, to show which pollutant carries the index.
+
+Each of the three answers a different part of the question; the set is not the same chart in three colours.
+
+### Criteria for Success
+- Data downloaded and cleaned, with no remaining missing values and every step documented in the notebook.
+- Three to four labelled visualizations that answer the question.
+- The research question answered explicitly in the summary, supported by the figures and the model.
+- A reasonable R-squared reported together with its limitations.
+- A checklist used to verify each deliverable before submission.
+
+### Deliverables
+- A Jupyter notebook with code, executed outputs and figures.
+- The final visual set that tells the air-quality story.
+- A short written summary of findings and limitations.
+
+### Status
+Proposal completed and submitted. The analysis has not been run yet, so this page reports the plan and the criteria, not results.
+
+### Document
+[Preliminary project proposal (PDF)](files/CISC7204-Assignment01-MC632743-PreliminaryProjectProposal.pdf)
+
+## Assignment 02: Pair Project — Crime and House Prices in London Boroughs
+
+### Pair and Scope
+Pair 06 is FAN ZIQIAN (MC635822) and WONG SI IEONG (MC632743). Assignment 02 covers Modules 01 to 05 — ten lab notebooks, five Dash projects — and a revised pair project proposal rebuilt from the Assignment 01 individual draft.
+
+### Research Question
+In London, do administrative areas with more recorded crime have lower average house prices? The pair tests the common-sense claim on 32 boroughs, using 2016–2018 means and a population-adjusted crime rate.
+
+### My Contribution
+My part was the written and administrative side: I rewrote the individual draft into a pair proposal, rebuilt the figure commentary sentence by sentence so that each sentence states what the axes carry and what the coefficient is, wrote the caption, set the cover page and the two-person division table, fixed the file name, checked the data citations against the London Datastore, GLA and HM Land Registry pages, and confirmed the Moodle upload for both members. I also led the Module 01 and Module 02 notebooks and reviewed the later modules. The cleaning, the join, the correlation code and the scatter code were FAN's.
+
+### Findings
+- Spearman ρ between the crime rate and average price is **0.47** (n = 32, p = 0.007), the opposite of the claim.
+- Median earnings correlate with price (**0.51**, p = 0.003) and with the crime rate (**0.59**, p = 3.9e-04); partialling earnings out lowers the crime–price coefficient to **0.24**.
+- The raw crime count, without population adjustment, reaches only **0.25** (p = 0.164).
+
+### Limitation
+The proposal reports a rank association on borough means. It does not estimate an effect on a household, and it does not treat the association as causal.
+
+### Deliverables and Links
+- [Revised pair project proposal (Word)](files/CISC7204-Assgn02-Pair06-RevisedProjectProposal.docx)
+- [Assignment 02 notebooks and Dash projects](https://github.com/wongsiieong/assignment-02-data-visualization)
+
+### Status
+Completed
+
 ## Team Project: Crime and House Prices in London Boroughs
 
 ### Research Question
@@ -45,7 +120,7 @@ In London, do boroughs with a higher recorded crime rate have lower average hous
 I was the scribe and liaison for Team 05, and my main responsibility was the written interpretation. Each member reported their own analysis part, and I assembled these paragraphs into one coherent interpretation that follows the notebook in the same order as its cells: the reader moves from the baseline scatter and correlations, through the earnings adjustment and robustness checks, to the within-borough change, without the narrative jumping ahead of the results. I checked that every statement in the write-up matched a number the clean-kernel rerun still printed, and kept the wording at the level of association rather than causation. Beyond the interpretation, I prepared the meeting minutes, kept the video recordings, did the caption pass, and assembled the forum package. As liaison, I circulated the draft and collected each owner's review of their own paragraph. The data processing, modelling, and code were produced jointly by the team; my role was to turn those results into a clear, consistent write-up.
 
 ### Team Members and Division of Work
-- **FAN ZI QIAN** (MC63582) — Coordinator, tracker: aggregation, baseline correlations, Figure 1, fitted line; coverage note, sample rules, baseline and closing paragraphs.
+- **FAN ZI QIAN** (MC635822) — Coordinator, tracker: aggregation, baseline correlations, Figure 1, fitted line; coverage note, sample rules, baseline and closing paragraphs.
 - **WONG SI IEONG** (MC632743) — Scribe, liaison: interpretation assembled from each owner's paragraph; minutes, video recordings, caption pass. *(Detailed in My Role above.)*
 - **HE YING** (MC631173) — Analyst, reviewer: earnings-adjusted association and the residual figure; earnings join, missing years, filled rubric.
 - **LI LU SHI** (MC639271) — Robustness, references, packaging: analysis without Westminster, count versus rate; reference list, new-row check, submission file.
