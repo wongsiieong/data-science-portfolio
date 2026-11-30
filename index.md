@@ -15,7 +15,11 @@
 
 ## Feedback and Improvement
 
-A classmate reviewed the first version of this portfolio. The feedback was that the page described the five education groups in text but did not show how large each group is, so a reader could not see the sample composition behind the comparison. I added a treemap of the education groups and placed it next to the violin plots in the featured project (commit [`227fca9`](https://github.com/wongsiieong/data-science-portfolio/commit/227fca9), *Add treemap visualization based on peer feedback*). The added figure is visible under [Featured Project](#featured).
+Two reviews shaped this page.
+
+**1. Sample composition (commit [`227fca9`](https://github.com/wongsiieong/data-science-portfolio/commit/227fca9)).** A classmate reviewed the first version and said the page described the five education groups in text but did not show how large each group is, so the reader could not see the sample behind the comparison. I added a treemap of the education groups next to the violin plots in the featured project.
+
+**2. Homepage organisation (commit `PENDING`).** A second review of the homepage said that the Assignment 02 lab charts sat inside the London findings without labels, that the four-panel subplot exercise did not help the crime-and-price question, and that the findings reported Spearman results without a chart showing crime against price. I moved the lab charts into a separate module-work block with one-sentence captions naming the axes, removed the four-panel figure, and placed the crime-versus-price scatter beside the findings with a caption that points to the upward slope.
 
 <a id="about"></a>
 
@@ -150,37 +154,74 @@ In London, do administrative areas with more recorded crime have lower average h
 ### My Contribution
 My part was the written and administrative side: I rewrote the individual draft into a pair proposal, rebuilt the figure commentary sentence by sentence so that each sentence states what the axes carry and what the coefficient is, wrote the caption, set the cover page and the two-person division table, fixed the file name, checked the data citations against the London Datastore, GLA and HM Land Registry pages, and confirmed the Moodle upload for both members. I also led the Module 01 and Module 02 notebooks and reviewed the later modules. The cleaning, the join, the correlation code and the scatter code were FAN's.
 
-### Visualisation Work: Selected Figures
-
-The visualisation notebooks and Dash apps for Modules 01 to 05 are in the [Assignment 02 repository](https://github.com/wongsiieong/assignment-02-data-visualization); the five Dash projects sit in the [dash folder](https://github.com/wongsiieong/assignment-02-data-visualization/tree/main/dash). The figures below are from the final automobile-sales notebook, the practice wildfire notebook, and the Matplotlib subplot exercise. Each one is a chart output from a notebook that runs from a clean kernel.
-
-![Automobile sales during recession periods, with the 1981–82 and 2007–09 recessions marked](images/assignment-02/sales-recession-periods.png)
-
-![Average automobile sales against average advertising expenditure in non-recession years](images/assignment-02/sales-vs-advertising.png)
-
-![Average automobile sales in recession and non-recession periods](images/assignment-02/average-sales-recession.png)
-
-![Vehicle-wise sales in recession and non-recession periods](images/assignment-02/vehicle-type-recession.png)
-
-![GDP variation in recession and non-recession periods, shown as two subplots with confidence bands](images/assignment-02/gdp-recession-subplots.png)
-
-![Effect of the unemployment rate on sales, by vehicle type](images/assignment-02/unemployment-vehicle-type.png)
-
-![Estimated fire area by year in the Australian wildfire data](images/assignment-02/fire-area-by-year.png)
-
-![Mean estimated fire radiative power against mean confidence](images/assignment-02/fire-power-vs-confidence.png)
-
-![Four plots in one figure: line, scatter, histogram and pie chart](images/assignment-02/four-plots-subplots.png)
-
-**What the figures show.** The two recession bands (1981–82 and 2007–09) mark periods when automobile sales fell sharply, so the time series is read against the economic calendar rather than on its own. Advertising spend moves with sales in non-recession years, but the plot is a comparison of averages, not evidence that spending causes sales. The recession and non-recession bars, and the vehicle-type split, show that the drop is not uniform across product lines. The GDP and unemployment panels put sales next to macro variables, with wide confidence bands that keep the reading cautious. The wildfire figures are a separate practice exercise: area burned varies strongly by year, and the power–confidence scatter is a data-quality relationship rather than a finding about fire behaviour. The four-panel figure is a layout exercise in choosing a chart type for each question, not four views of one number.
-
 ### Findings
+
+![Figure 1. Crime rate against average house price for the 32 London boroughs](images/team/crime_vs_house_price.png)
+
+*Figure 1. Each point is one borough; the horizontal axis is recorded crimes per 1,000 residents and the vertical axis is the average house price, both 2016–2018 means. The fitted line slopes upward, which runs against the claim that more crime means cheaper housing. This is Figure 1 of the pair proposal; the team notebook reproduces it.*
+
 - Spearman ρ between the crime rate and average price is **0.47** (n = 32, p = 0.007), the opposite of the claim.
 - Median earnings correlate with price (**0.51**, p = 0.003) and with the crime rate (**0.59**, p = 3.9e-04); partialling earnings out lowers the crime–price coefficient to **0.24**.
 - The raw crime count, without population adjustment, reaches only **0.25** (p = 0.164).
 
+![Figure 2. Crime–price correlation before and after earnings are partialled out](images/team/earnings_on_both_sides.png)
+
+*Figure 2. Bars compare the crime–price rank correlation before and after median earnings are partialled out: 0.47 falls to 0.24. The fall shows that earnings move with both variables; it is not an effect of crime on price.*
+
 ### Limitation
 The proposal reports a rank association on borough means. It does not estimate an effect on a household, and it does not treat the association as causal.
+
+### Lab exercises: Modules 01–05
+
+These figures are outputs from the Assignment 02 lab notebooks and Dash exercises. They are module work, not evidence for the London question above; each caption states what the axes carry. The full notebooks and the five Dash projects are in the [Assignment 02 repository](https://github.com/wongsiieong/assignment-02-data-visualization), with the Dash apps in the [dash folder](https://github.com/wongsiieong/assignment-02-data-visualization/tree/main/dash).
+
+**Automobile sales over time**
+
+![Automobile sales during recession periods, with the 1981–82 and 2007–09 recessions marked](images/assignment-02/sales-recession-periods.png)
+
+*Horizontal axis: year; vertical axis: average automobile sales. The shaded bands mark the 1981–82 and 2007–09 recessions. Module 05 time-series exercise.*
+
+**Advertising spend against sales**
+
+![Average automobile sales against average advertising expenditure in non-recession years](images/assignment-02/sales-vs-advertising.png)
+
+*Horizontal axis: average advertising expenditure; vertical axis: average automobile sales in non-recession years. Module 05 scatter exercise.*
+
+**Recession and non-recession average sales**
+
+![Average automobile sales in recession and non-recession periods](images/assignment-02/average-sales-recession.png)
+
+*Horizontal axis: period (recession or non-recession); vertical axis: average automobile sales. Module 05 bar exercise.*
+
+**Sales by vehicle type**
+
+![Vehicle-wise sales in recession and non-recession periods](images/assignment-02/vehicle-type-recession.png)
+
+*Horizontal axis: vehicle type within each period; vertical axis: average automobile sales. Module 05 grouped-bar exercise.*
+
+**GDP in the two periods**
+
+![GDP variation in recession and non-recession periods, shown as two subplots with confidence bands](images/assignment-02/gdp-recession-subplots.png)
+
+*Two panels; horizontal axis: period, vertical axis: GDP, with confidence bands. Module 05 subplot exercise.*
+
+**Unemployment rate and sales by vehicle type**
+
+![Effect of the unemployment rate on sales, by vehicle type](images/assignment-02/unemployment-vehicle-type.png)
+
+*Horizontal axis: unemployment rate; vertical axis: automobile sales, with one line per vehicle type. Module 05 multi-line exercise.*
+
+**Estimated fire area by year**
+
+![Estimated fire area by year in the Australian wildfire data](images/assignment-02/fire-area-by-year.png)
+
+*Horizontal axis: year; vertical axis: mean estimated fire area, using the Australian wildfire practice data. Practice-notebook line exercise.*
+
+**Fire radiative power against confidence**
+
+![Mean estimated fire radiative power against mean confidence](images/assignment-02/fire-power-vs-confidence.png)
+
+*Horizontal axis: mean estimated fire radiative power; vertical axis: mean confidence. Practice-notebook scatter exercise used as a data-quality check, not a finding about fire behaviour.*
 
 ### Deliverables and Links
 - [Revised pair project proposal (Word)](files/CISC7204-Assgn02-Pair06-RevisedProjectProposal.docx)
@@ -211,9 +252,8 @@ I was the scribe and liaison for Team 05, and my main responsibility was the wri
 The team averaged monthly house prices to calendar years, summed crime counts, and computed a crime rate per 1,000 residents. Association was measured with Spearman's rank correlation, and a partial Spearman correlation residualised both rank series on median earnings. Tools: Python, pandas, NumPy, SciPy, and Matplotlib.
 
 ### Visualization
-![Crime rate against average house price for London boroughs](images/team/crime_vs_house_price.png)
 
-![Spearman correlations before and after earnings are partialled out](images/team/earnings_on_both_sides.png)
+The baseline scatter is Figure 1 in the Assignment 02 findings above, and the earnings comparison is Figure 2. The team notebook reproduces both, and the team report carries the same captions.
 
 ### Findings
 - The crime rate and average price have a Spearman ρ of **0.47** (n = 32, p = 0.007). The association is positive: boroughs with more recorded crime per resident tend to have higher prices, not lower ones.
