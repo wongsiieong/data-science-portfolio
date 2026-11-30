@@ -1,13 +1,30 @@
 # WONG SI IEONG — Data Science Portfolio
 
+**Live site:** <https://wongsiieong.github.io/data-science-portfolio/> · **GitHub:** <https://github.com/wongsiieong>
+
+**Jump to:** [About](#about) · [Skills](#skills) · [Projects](#projects) · [Featured project](#featured) · [Assignment 01](#a1) · [Assignment 02](#a2) · [Team project](#team) · [Reproducibility](#repro) · [Data sources](#sources) · [Contact](#contact)
+
+### Portfolio at a glance
+
+- **Individual work** — an education, salary and working-hours analysis on 385 workers, written as a notebook that runs from a clean kernel, with two figures and a stated limitation.
+- **Pair work (Pair 06)** — a London crime-and-house-price study across 32 boroughs, reported as a rank correlation (ρ = 0.47) and then adjusted for earnings (0.24), plus ten lab notebooks and five Dash projects.
+- **Team work (Team 05)** — a six-person project on the same London data, where I was scribe and liaison and wrote the interpretation that ties each member's results together.
+- **What ties it together** — every claim on this page can be traced to a number printed by a notebook, and every project links to a public repository that can be re-run.
+
+<a id="about"></a>
+
 ## About Me
-I am a Data Science student at the University of Macau. I am developing skills in Python, data analysis, and visualization, and my projects focus on turning a research question into a clear, reproducible analysis.
+I am a Data Science student at the University of Macau. I am developing skills in Python, data analysis, and visualization, and my projects focus on turning a research question into a clear, reproducible analysis. This portfolio collects work at three levels — individual, pair and team — so that the same habits can be checked across different kinds of collaboration.
+
+<a id="skills"></a>
 
 ## Technical Skills
 - **Programming**: Python, pandas, numpy, basic SQL
 - **Visualization**: matplotlib, seaborn, squarify
 - **Tools**: Jupyter Notebook, Anaconda, Git/GitHub
 - **Data analysis**: data cleaning, exploratory data analysis, statistical plotting
+
+<a id="projects"></a>
 
 ## Projects
 
@@ -18,6 +35,8 @@ I am a Data Science student at the University of Macau. I am developing skills i
 | [Air Quality in Macau — Preliminary Proposal](#assignment-01-preliminary-proposal-air-quality-in-macau) | Individual proposal | Proposal completed |
 | [Crime and House Prices in London Boroughs — Pair Proposal](#assignment-02-pair-project-crime-and-house-prices-in-london-boroughs) | Pair (Pair 06) | Completed |
 | [Crime and House Prices in London Boroughs — Team Project](#team-project-crime-and-house-prices-in-london-boroughs) | Team (Team 05) | Completed |
+
+<a id="featured"></a>
 
 ## Featured Project: Education, Salary and Working Hours Analysis
 
@@ -46,9 +65,14 @@ This is observational data, so the plots show correlation rather than causation.
 ### Status
 Completed
 
+<a id="a1"></a>
+
 ## Assignment 01: Analysis Notebooks
 
 Ten lab notebooks, a practice project and a final project were completed for Assignment 01. Two figures from the notebook outputs are shown here; the full notebooks are in the [Assignment 01 repository](https://github.com/wongsiieong/assignment-01-data-analysis).
+
+- [Final project notebook — King County house pricing](https://github.com/wongsiieong/assignment-01-data-analysis/tree/main/house-pricing-final)
+- [Practice project notebook — medical insurance charges](https://github.com/wongsiieong/assignment-01-data-analysis/tree/main/insurance-practice)
 
 ### Final project: house prices against floor area
 
@@ -107,6 +131,8 @@ Proposal completed and submitted. The analysis has not been run yet, so this pag
 
 [Same proposal as PDF](files/CISC7204-Assignment01-MC632743-PreliminaryProjectProposal.pdf)
 
+<a id="a2"></a>
+
 ## Assignment 02: Pair Project — Crime and House Prices in London Boroughs
 
 ### Pair and Scope
@@ -120,7 +146,7 @@ My part was the written and administrative side: I rewrote the individual draft 
 
 ### Visualisation Work: Selected Figures
 
-The visualisation notebooks and Dash apps for Modules 01 to 05 are in the [Assignment 02 repository](https://github.com/wongsiieong/assignment-02-data-visualization). The figures below are from the final automobile-sales notebook, the practice wildfire notebook, and the Matplotlib subplot exercise. Each one is a chart output from a notebook that runs from a clean kernel.
+The visualisation notebooks and Dash apps for Modules 01 to 05 are in the [Assignment 02 repository](https://github.com/wongsiieong/assignment-02-data-visualization); the five Dash projects sit in the [dash folder](https://github.com/wongsiieong/assignment-02-data-visualization/tree/main/dash). The figures below are from the final automobile-sales notebook, the practice wildfire notebook, and the Matplotlib subplot exercise. Each one is a chart output from a notebook that runs from a clean kernel.
 
 ![Automobile sales during recession periods, with the 1981–82 and 2007–09 recessions marked](images/assignment-02/sales-recession-periods.png)
 
@@ -140,6 +166,8 @@ The visualisation notebooks and Dash apps for Modules 01 to 05 are in the [Assig
 
 ![Four plots in one figure: line, scatter, histogram and pie chart](images/assignment-02/four-plots-subplots.png)
 
+**What the figures show.** The two recession bands (1981–82 and 2007–09) mark periods when automobile sales fell sharply, so the time series is read against the economic calendar rather than on its own. Advertising spend moves with sales in non-recession years, but the plot is a comparison of averages, not evidence that spending causes sales. The recession and non-recession bars, and the vehicle-type split, show that the drop is not uniform across product lines. The GDP and unemployment panels put sales next to macro variables, with wide confidence bands that keep the reading cautious. The wildfire figures are a separate practice exercise: area burned varies strongly by year, and the power–confidence scatter is a data-quality relationship rather than a finding about fire behaviour. The four-panel figure is a layout exercise in choosing a chart type for each question, not four views of one number.
+
 ### Findings
 - Spearman ρ between the crime rate and average price is **0.47** (n = 32, p = 0.007), the opposite of the claim.
 - Median earnings correlate with price (**0.51**, p = 0.003) and with the crime rate (**0.59**, p = 3.9e-04); partialling earnings out lowers the crime–price coefficient to **0.24**.
@@ -154,6 +182,8 @@ The proposal reports a rank association on borough means. It does not estimate a
 
 ### Status
 Completed
+
+<a id="team"></a>
 
 ## Team Project: Crime and House Prices in London Boroughs
 
@@ -192,3 +222,40 @@ The result describes 32 boroughs in 2016–2018. It does not show that crime cau
 
 ### Status
 Completed
+
+<a id="repro"></a>
+
+## Reproducibility
+
+Each project lives in its own public repository, with a `requirements.txt` and a README that states the research question, the data, the method and the commands needed to re-run the analysis.
+
+| Repository | What it contains | How to re-run |
+|---|---|---|
+| [data-science-project](https://github.com/wongsiieong/data-science-project) | Education–salary notebook, dataset, two figures, requirements | `pip install -r requirements.txt`, then run `education_salary_analysis.ipynb` top to bottom |
+| [assignment-01-data-analysis](https://github.com/wongsiieong/assignment-01-data-analysis) | Ten lab notebooks, final house-pricing project, practice insurance project | Open the two project folders and run the notebooks in order |
+| [assignment-02-data-visualization](https://github.com/wongsiieong/assignment-02-data-visualization) | Visualisation notebooks, five Dash apps, final automobile-sales and wildfire practice work | `pip install -r requirements.txt`; run notebooks, then `python app.py` inside each Dash folder |
+| [cisc7204-london-boroughs](https://github.com/DeoxysD/cisc7204-london-boroughs) | Team data, notebooks, codebook and figures for the London study | Follow the team README and codebook; the analysis notebook is in `notebooks/` |
+
+The notebook outputs shown on this page come from executed notebooks. The team analysis was re-run from a clean kernel before the final archive was submitted, so the figures and the numbers in the report are produced by the same code.
+
+<a id="sources"></a>
+
+## Data Sources and Permissions
+
+- **Education, salary and working hours** — dataset supplied for the CISC7204 teaching exercise at the University of Macau; used for academic analysis only, contains no personal identifiers.
+- **London crime and house prices** — public borough-level data from the London Datastore, the Greater London Authority and HM Land Registry, aggregated to 2016–2018 means by the team.
+- **Macau air quality (proposal only)** — the Assignment 01 proposal names the IQAir Macau monitoring page and OpenAQ as open sources; no readings are published here because the analysis has not been run.
+
+No passwords, API keys or restricted datasets are included in any repository.
+
+<a id="contact"></a>
+
+## Contact
+
+**WONG SI IEONG** — mc63274@um.edu.mo — GitHub [@wongsiieong](https://github.com/wongsiieong)
+
+### Note on AI use
+
+AI tools were used for drafting, formatting and language checking. Every number on this page was checked against the output of the notebook it comes from, and the code was executed before publication.
+
+*Last updated: 30 November 2026.*

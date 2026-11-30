@@ -9,12 +9,19 @@ GitHub Pages site for the CISC7204 Data Science Portfolio.
 - Team project repository: https://github.com/DeoxysD/cisc7204-london-boroughs
 
 ## Structure
-- `index.md` — portfolio page (About Me, Technical Skills, Projects, Featured Project, Assignment 01 proposal, Assignment 02 pair project, Team Project)
+- `index.md` — portfolio page (About Me, Technical Skills, Projects, Featured Project, Assignment 01 notebooks and proposal, Assignment 02 pair project, Team Project, Reproducibility, Data Sources, Contact)
 - `files/` — the Assignment 01 preliminary proposal (Word and PDF) and the Assignment 02 revised pair proposal (Word)
 - `images/` — figures for the individual project
 - `images/assignment-01/` — notebook figures from the Assignment 01 final and practice projects
 - `images/assignment-02/` — notebook figures from the Assignment 02 visualisation work
 - `images/team/` — figures for the team project
+
+## Portfolio checklist
+- [x] Portfolio website is accessible (GitHub Pages, HTTP 200)
+- [x] Project code and documentation are organized by repository and folder
+- [x] Findings are supported by readable visualizations with captions
+- [x] Analysis can be reproduced using the README instructions in each repository
+- [x] All links work, and no sensitive information is exposed
 
 ## Projects on the page
 | Project | Level | Status |
