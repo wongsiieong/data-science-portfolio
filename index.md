@@ -19,7 +19,7 @@ Two reviews shaped this page.
 
 **1. Sample composition (commit [`227fca9`](https://github.com/wongsiieong/data-science-portfolio/commit/227fca9)).** A classmate reviewed the first version and said the page described the five education groups in text but did not show how large each group is, so the reader could not see the sample behind the comparison. I added a treemap of the education groups next to the violin plots in the featured project.
 
-**2. Homepage organisation (commit `PENDING`).** A second review of the homepage said that the Assignment 02 lab charts sat inside the London findings without labels, that the four-panel subplot exercise did not help the crime-and-price question, and that the findings reported Spearman results without a chart showing crime against price. I moved the lab charts into a separate module-work block with one-sentence captions naming the axes, removed the four-panel figure, and placed the crime-versus-price scatter beside the findings with a caption that points to the upward slope.
+**2. Homepage organisation (commit [`350740e`](https://github.com/wongsiieong/data-science-portfolio/commit/350740e)).** A second review of the homepage said that the Assignment 02 lab charts sat inside the London findings without labels, that the four-panel subplot exercise did not help the crime-and-price question, and that the findings reported Spearman results without a chart showing crime against price. I moved the lab charts into a separate module-work block with one-sentence captions naming the axes, removed the four-panel figure, and placed the crime-versus-price scatter beside the findings with a caption that points to the upward slope.
 
 <a id="about"></a>
 
